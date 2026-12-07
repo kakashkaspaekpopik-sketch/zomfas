@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Zomfas</string>
+    <string name="add_lesson_title">Новый урок</string>
+    <string name="hint_subject">Название предмета</string>
+    <string name="hint_link">Ссылка на Zoom</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="empty_list">Пока нет уроков.\nНажмите «+», чтобы добавить первый.</string>
+    <string name="error_empty_fields">Заполните оба поля</string>
+    <string name="delete_confirm_title">Удалить урок?</string>
+    <string name="delete_confirm_message">Урок «%1$s» будет удалён</string>
+    <string name="cannot_open_link">Не удалось открыть ссылку</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Zomfas" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/zomfas_blue_light</item>
+        <item name="colorPrimaryDark">@color/zomfas_blue_dark</item>
+        <item name="colorAccent">@color/zomfas_blue_light</item>
+        <item name="android:windowBackground">@color/zomfas_bg</item>
+        <item name="android:statusBarColor" tools:targetApi="21">@color/zomfas_blue_dark</item>
+    </style>
+</resources>
